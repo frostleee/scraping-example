@@ -32,6 +32,14 @@ To try your own HTML with the same structure, put an `index.html` and its linked
 
 The original 2020 example used Puppeteer to visit a live news site. This version keeps the listing-to-article workflow but runs against local HTML, without a browser, proxy, or third-party site.
 
+## Try it as an exercise
+
+Change an article's author in a fixture and compare the output of `npm start`.
+Then remove the byline and see why the parser returns `null`. To practice writing
+selectors, add another field to a fixture, extract it in `scrape.js`, and update
+the expected output in `scrape.test.js`.
+
 ## License
 
-[MIT](LICENSE)
+This is an educational example released under the [MIT License](LICENSE).
+The license also permits reuse outside educational settings.
